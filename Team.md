@@ -4,10 +4,10 @@
 * [Созанчук Мария Андреевна](https://github.com/bee-crypt) - группа 241-351
 * [Крамской Илья Сергеевич](https://github.com/Draponoid) - группа 241-351
 
-## Проект по дисциплине "Технологии и методы программирования":
-### [Домашняя страница](https://github.com/Silf-daytoday/TaMP/wiki)
+# Проект по дисциплине "Технологии и методы программирования":
+ [Домашняя страница](https://github.com/Silf-daytoday/TaMP/wiki)
 
-### [Документация](https://github.com/Silf-daytoday/TaMP/wiki/Documents)
+ [Документация](https://github.com/Silf-daytoday/TaMP/wiki/Documents)
 
-### [Ход работы](https://github.com/Silf-daytoday/TaMP/wiki/Work)
+ [Ход работы](https://github.com/Silf-daytoday/TaMP/wiki/Work)
 
